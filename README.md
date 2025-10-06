@@ -1,6 +1,26 @@
-<p align="center">
-  <img src="banner.png" alt="Mohamed Abouelazm - AI Engineer & Data Scientist" />
-</p>
+
+```
+████████████████████████████████████████████████████████████  ██╗  ██╗███████╗██╗     ██╗      ██████╗
+████████████████████████████████████████████████████████████  ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
+███████████████████████████████████`.        ╙██████████████  ███████║█████╗  ██║     ██║     ██║   ██║
+████████████████████████████████▀  ¿▓▓▓▓▓▓▓▓▄/ "████████████  ██╔══██║██╔══╝  ██║     ██║     ██║   ██║
+██████████████████████████████▀.  ▓▓▓▓▓▓▓▓▓▓▓▓   ▐██████████  ██║  ██║███████╗███████╗███████╗╚██████╔╝▄█╗
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓  ` ██████████  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝ ╚═╝
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓   ▄██████████
+▀██████████████████████████████▌  ▀▀▓▓▓▓▓▓▓▌╓╖. ████████████  ███╗   ██╗██╗ ██████╗███████╗  ████████╗ ██████╗
+█▄▀██████████████████████████████▄ ╩╦╙▀▀▀▀▀ ╣`,█████████████  ████╗  ██║██║██╔════╝██╔════╝  ╚══██╔══╝██╔═══██╗
+▄▀█▄╙█████████████████████▀▀▀▀█████▄▄ .... ,▄███████▀███████  ██╔██╗ ██║██║██║     █████╗       ██║   ██║   ██║
+██▄▀█▄╙█████████████████▀  ╪╢%╦══~╓,└ ╚▒▒▒ ╙▀|,╓╓═╤H   ▀████  ██║╚██╗██║██║██║     ██╔══╝       ██║   ██║   ██║
+█▀▀▀-▀█▌▄▀█████████████   ║▒▒▒▒▒▒▒▒▒▒╢╦ ╘ -╣▒▒▒▒▒▒▒▒▒╢╕   ▀█  ██║ ╚████║██║╚██████╗███████╗     ██║   ╚██████╔╝
+██▄▀██└║▄▄▄████████████▄          ═╕╕╕╕╕═╕═══════       ▄▄▄▄  ╚═╝  ╚═══╝╚═╝ ╚═════╝╚══════╝     ╚═╝    ╚═════╝
+████▄▀█▌║███  ████████▌         ╕   ╩▒▒▒▒▒▒▒▒▒Ñ          ███
+██████▌Ö▓▌   ▀██████████`╔▒▒╣ █ ▒▒m   ╚▒╢▒▒▒╩ -╣▒ ▌ ▒▒▒ ████  ███╗   ███╗███████╗███████╗████████╗  ██╗   ██╗ ██████╗ ██╗   ██╗
+████ -"" ∞╙,▀.╙▀███████╜ ▒▒▒ ▄█ Ñ   -   S.  ═▒▒▒▒ █ ║▒▒╕└███  ████╗ ████║██╔════╝██╔════╝╚══██╔══╝  ╚██╗ ██╔╝██╔═══██╗██║   ██║
+████████▄ -«   ∞▄.▀",╓═     ╒██   ═╣▒▒ `Ñ╛        █▌ ▒▒▒ ███  ██╔████╔██║█████╗  █████╗     ██║      ╚████╔╝ ██║   ██║██║   ██║
+█████████▌ º     ╤╣▒╣╩^",▄▄███▀  ▒▒╣"     ''''''' ▀▀     `██  ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║       ╚██╔╝  ██║   ██║██║   ██║
+█████████  ▌       ▄▄████████─         ---------    L'▒▒▒ ██  ██║ ╚═╝ ██║███████╗███████╗   ██║        ██║   ╚██████╔╝╚██████╔╝
+▀▀▀▀▀▀▀▀▀▀▀▀▀-     ▀▀▀▀▀▀▀▀▀▀       '╧╧╧╧╧╧╧╧╧`     ╚ ╧╧╧- ▀  ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝        ╚═╝    ╚═════╝  ╚═════╝
+```
 
 <!-- Header -->
 <div align="center">
@@ -32,62 +52,40 @@
 
 ## 🧠 Tech Stack
 
-<!-- 🧩 Row 1: Core Languages & Frameworks -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,js,flask,docker,git" />
+<!-- Programming Languages & Algorithms -->
+<p align="center" style="margin:4px 0; line-height:0;">
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=mysql,flask,matlab" />
 </p>
 
-<!-- 🤖 Row 2: AI, ML & LLM Frameworks -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas,matplotlib,seaborn" />
-  <!-- LangChain -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/langchain-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/langchain-dark.svg">
-    <img alt="LangChain" title="LangChain" width="42" height="42" src="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/langchain-light.svg">
-  </picture>
-  <!-- Hugging Face -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/huggingface-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/huggingface-dark.svg">
-    <img alt="Hugging Face" title="Hugging Face" width="42" height="42" src="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/huggingface-light.svg">
-  </picture>
-  <!-- OpenAI -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/openai-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/openai-dark.svg">
-    <img alt="OpenAI" title="OpenAI" width="42" height="42" src="https://raw.githubusercontent.com/MohamedMaged262/assets/main/icons/openai-light.svg">
-  </picture>
+<!-- Machine Learning & AI -->
+<p align="center" style="margin:4px 0; line-height:0;">
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch" />
+  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langchain.svg" width="42" height="42" title="LangChain" />
+  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg" width="42" height="42" title="Hugging Face" />
+  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" width="42" height="42" title="OpenAI API" />
 </p>
+<!-- Cloud & Deployment -->
+<p align="center" style="margin:4px 0 10px 0; line-height:0;">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="42" height="42" title="Apache2" />
+  <img src="https://skillicons.dev/icons?i=docker,git,ubuntu" />
+</p>
+
 
 
 
 
 ---
 
-## 📌 Featured Projects  
+## 🎓 Education & Certifications - 📄 Research Publication  
 
-### 🏥 Doctor Booking & Consultation Website  
-➡️ Built with **Flask + SQLAlchemy + Bootstrap**, integrated an **AI chatbot** for diagnosis suggestions using **LangChain & GPT API**.  
-🔗 [View Repo](#)
-
-### 📚 AI Learning Management System (LMS)  
-➡️ Developed with **React + LLMs**, providing **personalized student support** and **intelligent tutoring**.  
-🔗 [View Repo](#)
-
-### 🧪 Diabetes Prediction Chatbot  
-➡️ LLM-powered chatbot that predicts diabetes risk using **medical datasets**, emphasizing **explainable AI**.  
-🔗 [View Repo](#)
-
-### 📄 Research Publication  
-➡️ *Knowledge Augmented Significant Language Model-Based Chatbot for Explainable Diabetes Mellitus Prediction*  
-[IEEE Publication Link](https://ieeexplore.ieee.org/document/10857525)
-
----
-
-## 🎓 Education & Certifications  
+<img align="right" alt="Coding animation" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
 🎓 **BSc in Artificial Intelligence** – Galala University (2021–2025)  
+
+📄 Research Publication
+➡️ *Knowledge Augmented Significant Language Model-Based Chatbot for Explainable Diabetes Mellitus Prediction*  
+[IEEE Publication Link](https://ieeexplore.ieee.org/document/10857525)
 
 📜 Certifications:  
 - [Supervised ML: Regression & Classification – Coursera](https://coursera.org/verify/7S7Z9Z3HCPV5)  
